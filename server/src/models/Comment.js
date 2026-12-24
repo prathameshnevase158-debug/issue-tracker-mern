@@ -1,0 +1,2 @@
+import mongoose from 'mongoose';
+const schema=new mongoose.Schema({ticket:{type:mongoose.Schema.Types.ObjectId,ref:'Ticket',required:true},user:{type:mongoose.Schema.Types.ObjectId,ref:'User',required:true},text:{type:String,required:true,trim:true,maxlength:3000},parent:{type:mongoose.Schema.Types.ObjectId,ref:'Comment',default:null}},{timestamps:true}); export default mongoose.model('Comment',schema);
